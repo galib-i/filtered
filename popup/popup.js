@@ -8,13 +8,19 @@ function debounce(func, delay) {
   };
 }
 
-const cleanTerms = (input) =>
-  input
-    .trim()
-    .replace(/\s+/g, " ") // Multiple spaces
-    .replace(/\s+,/g, ",") // Space before comma
-    .replace(/,+/g, ",") // Multiple commas to single comma
-    .replace(/^,|,$/g, ""); // Remove leading/trailing commas
+// Removes duplicates regardless of casing, extra spaces and commas
+const cleanTerms = (input) => {
+  const unique = new Map();
+
+  for (const term of input.split(",")) {
+    const cleaned = term.trim().replace(/\s+/g, " ");
+    if (!cleaned) continue;
+    const key = cleaned.toLowerCase();
+    if (!unique.has(key)) unique.set(key, cleaned); // keep first casing
+  }
+
+  return [...unique.values()].join(", ");
+};
 
 const countTerms = (input) =>
   input && input.trim()
