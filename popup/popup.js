@@ -8,28 +8,13 @@ function debounce(func, delay) {
   };
 }
 
-// Removes duplicates regardless of casing, extra spaces and commas
-const cleanTerms = (input) => {
-  const unique = new Map();
-
-  for (const term of input.split(",")) {
-    const cleaned = term.trim().replace(/\s+/g, " ");
-    if (!cleaned) continue;
-    const key = cleaned.toLowerCase();
-    if (!unique.has(key)) unique.set(key, cleaned); // keep first casing
-  }
-
-  return [...unique.values()].join(", ");
-};
+// String uses parser: no duplicates and first casing only
+const cleanTerms = (input) => parseTermsList(input).join(", ");
 
 const countTerms = (input) =>
-  input && input.trim()
-    ? input
-        .split(",")
-        .map((term) => term.trim())
-        // Single characters are ignored by the filters, so don't count them
-        .filter((term) => term.length >= 2).length
-    : 0;
+  parseTermsList(input)
+    // Single characters are ignored by the filters, so don't count them
+    .filter((term) => term.length >= 2).length;
 
 document.addEventListener("DOMContentLoaded", () => {
   const el = (id) => document.getElementById(id);

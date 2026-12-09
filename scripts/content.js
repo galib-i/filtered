@@ -22,10 +22,9 @@ const parseLikes = (text) => {
 };
 
 const parseTerms = (value) =>
-  value
-    .split(",")
-    .map((term) => term.trim().toLowerCase().replace(/\s+/g, " "))
-    .filter(Boolean);
+  parseTermsList(value)
+    .map((term) => term.toLowerCase())
+    .filter((term) => term.length >= 2);
 
 const itemTitle = (itemContainer) =>
   titleFromAlt(itemContainer.querySelector("img[alt]")).toLowerCase().replace(/\s+/g, " ");
@@ -34,9 +33,7 @@ function isNegativeMatch(text, negativeList) {
   if (!text) return false;
 
   return negativeList.some((negative) =>
-    settings.enablePartialMatching
-      ? negative.length >= 2 && text.includes(negative) // a single letter would risk hiding the whole feed
-      : text === negative,
+    settings.enablePartialMatching ? text.includes(negative) : text === negative,
   );
 }
 
@@ -104,8 +101,7 @@ function filterItems() {
   }
 
   if (settings.enableNarrowToTitles) {
-    // One letter would blank the feed, so require two
-    const narrowList = parseTerms(settings.narrowToTitles).filter((term) => term.length >= 2);
+    const narrowList = parseTerms(settings.narrowToTitles);
     if (narrowList.length) narrowByTitles(narrowList);
   }
 
@@ -160,8 +156,9 @@ function showItemTitles() {
     titleElem.style.whiteSpace = "normal";
 
     let titleParent = priceElem.parentElement;
-    while (getComputedStyle(titleParent).display === "flex")
+    while (titleParent && getComputedStyle(titleParent).display === "flex")
       titleParent = titleParent.parentElement;
+    if (!titleParent) return;
     titleParent.insertBefore(titleElem, titleParent.firstElementChild);
   });
 }
