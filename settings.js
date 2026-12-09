@@ -10,4 +10,5 @@ const DEFAULT_SETTINGS = {
   narrowToTitles: "",
   enableMinLikes: false,
   minLikes: "",
+  maxLikes: "",
 };

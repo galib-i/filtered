@@ -63,13 +63,14 @@ function filterByTitles(negativeBrandList) {
   });
 }
 
-function filterByLikes(minLikes) {
+function filterByLikes(minLikes, maxLikes) {
   document.querySelectorAll(ITEM_CONTAINER_SELECTORS).forEach((itemContainer) => {
     if (itemContainer.style.display === "none") return;
 
     // No count means no favourites yet, so it counts as zero
     const countNode = itemContainer.querySelector(FAVOURITE_COUNT_SELECTOR);
-    if (parseLikes(countNode?.textContent) < minLikes) {
+    const likes = parseLikes(countNode?.textContent);
+    if ((minLikes !== null && likes < minLikes) || (maxLikes !== null && likes > maxLikes)) {
       itemContainer.style.display = "none";
     }
   });
@@ -109,8 +110,18 @@ function filterItems() {
   }
 
   if (settings.enableMinLikes) {
-    const minLikes = parseInt(settings.minLikes, 10);
-    if (minLikes > 0) filterByLikes(minLikes);
+    const min = parseInt(settings.minLikes, 10);
+    const max = parseInt(settings.maxLikes, 10);
+
+    // Empty means no limit. Skip when Min > Max don't blank the feed
+    const minLikes = Number.isFinite(min) ? min : null;
+    const maxLikes = Number.isFinite(max) ? max : null;
+    if (
+      (minLikes !== null || maxLikes !== null) &&
+      !(minLikes !== null && maxLikes !== null && minLikes > maxLikes)
+    ) {
+      filterByLikes(minLikes, maxLikes);
+    }
   }
 }
 
@@ -149,7 +160,8 @@ function showItemTitles() {
     titleElem.style.whiteSpace = "normal";
 
     let titleParent = priceElem.parentElement;
-    while (getComputedStyle(titleParent).display === "flex") titleParent = titleParent.parentElement;
+    while (getComputedStyle(titleParent).display === "flex")
+      titleParent = titleParent.parentElement;
     titleParent.insertBefore(titleElem, titleParent.firstElementChild);
   });
 }
@@ -199,7 +211,8 @@ chrome.storage.onChanged.addListener((changes, area) => {
     changes.enableNarrowToTitles ||
     changes.narrowToTitles ||
     changes.enableMinLikes ||
-    changes.minLikes
+    changes.minLikes ||
+    changes.maxLikes
   ) {
     applyRules();
   }

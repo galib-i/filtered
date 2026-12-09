@@ -68,24 +68,44 @@
 
     <div class="likes-section is-off" id="likesSection">
       <div class="section-head with-leading-toggle">
-        <label class="mini-switch" title="Enable minimum favourites">
-          <input type="checkbox" id="enableMinLikes" aria-label="Enable minimum favourites" />
+        <label class="mini-switch" title="Enable favourite range">
+          <input type="checkbox" id="enableMinLikes" aria-label="Enable favourite range" />
           <span class="mini-track"><span class="mini-thumb"></span></span>
         </label>
         <span class="section-title">Hide by favourite count</span>
       </div>
-      <input
-        type="number"
-        class="narrow-input likes-input"
-        id="minLikes"
-        min="1"
-        step="1"
-        inputmode="numeric"
-        placeholder="10"
-        aria-label="Minimum favourites"
-        disabled
-      />
-      <p class="hint">No count means 0.</p>
+      <div class="range-row">
+        <div class="field">
+          <label for="minLikes">Min</label>
+          <input
+            type="number"
+            class="narrow-input likes-input"
+            id="minLikes"
+            min="0"
+            step="1"
+            inputmode="numeric"
+            placeholder="5"
+            aria-label="Minimum favourites"
+            disabled
+          />
+        </div>
+        <div class="field">
+          <label for="maxLikes">Max</label>
+          <input
+            type="number"
+            class="narrow-input likes-input"
+            id="maxLikes"
+            min="0"
+            step="1"
+            inputmode="numeric"
+            placeholder="50"
+            aria-label="Maximum favourites"
+            disabled
+          />
+        </div>
+      </div>
+      <p class="hint" id="likesHint">Empty means no limit.</p>
+      <p class="error" id="likesError" hidden>Min can’t be more than Max.</p>
     </div>
 
     <hr class="divider" />

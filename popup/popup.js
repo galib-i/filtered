@@ -46,7 +46,10 @@ document.addEventListener("DOMContentLoaded", () => {
   const narrowHint = el("narrowHint");
   const enableMinLikesCheckbox = el("enableMinLikes");
   const minLikesInput = el("minLikes");
+  const maxLikesInput = el("maxLikes");
   const likesSection = el("likesSection");
+  const likesHint = el("likesHint");
+  const likesError = el("likesError");
 
   const KEYS = Object.keys(DEFAULT_SETTINGS);
   const DEBOUNCE = 300; // ms
@@ -89,12 +92,27 @@ document.addEventListener("DOMContentLoaded", () => {
     const enabled = enableMinLikesCheckbox.checked;
     likesSection.classList.toggle("is-off", !enabled);
     minLikesInput.disabled = !enabled;
+    maxLikesInput.disabled = !enabled;
+    validateLikesRange();
   };
 
-  // Keeps a plain positive integer
-  const cleanLikesInput = () => {
-    const digits = minLikesInput.value.replace(/\D.*$/, "").replace(/^0+/, "");
-    if (digits !== minLikesInput.value) minLikesInput.value = digits;
+  // Error when Min > Max, still saves
+  const validateLikesRange = () => {
+    const min = minLikesInput.value === "" ? null : parseInt(minLikesInput.value, 10);
+    const max = maxLikesInput.value === "" ? null : parseInt(maxLikesInput.value, 10);
+    const invalid =
+      min !== null && max !== null && Number.isFinite(min) && Number.isFinite(max) && min > max;
+    minLikesInput.classList.toggle("invalid", invalid);
+    maxLikesInput.classList.toggle("invalid", invalid);
+    likesError.hidden = !invalid;
+    likesHint.hidden = invalid;
+    return !invalid;
+  };
+
+  // Keeps a positive, allows a single zero so Max 0 = only unliked items
+  const cleanLikesInput = (input = minLikesInput) => {
+    const digits = input.value.replace(/\D.*$/, "").replace(/^0+(?=\d)/, "");
+    if (digits !== input.value) input.value = digits;
   };
 
   let lastSaved = "";
@@ -131,7 +149,9 @@ document.addEventListener("DOMContentLoaded", () => {
     renderHide();
     renderNarrow();
     renderLikes();
-    cleanLikesInput();
+    cleanLikesInput(minLikesInput);
+    cleanLikesInput(maxLikesInput);
+    validateLikesRange();
   });
 
   // Toggles drive the derived UI, then persist
@@ -154,12 +174,26 @@ document.addEventListener("DOMContentLoaded", () => {
   });
 
   minLikesInput.addEventListener("input", () => {
-    cleanLikesInput();
+    cleanLikesInput(minLikesInput);
+    validateLikesRange();
+    dsaveSettings();
+  });
+
+  maxLikesInput.addEventListener("input", () => {
+    cleanLikesInput(maxLikesInput);
+    validateLikesRange();
     dsaveSettings();
   });
 
   minLikesInput.addEventListener("blur", () => {
-    cleanLikesInput();
+    cleanLikesInput(minLikesInput);
+    validateLikesRange();
+    saveSettings();
+  });
+
+  maxLikesInput.addEventListener("blur", () => {
+    cleanLikesInput(maxLikesInput);
+    validateLikesRange();
     saveSettings();
   });
 

@@ -79,7 +79,7 @@ input[type="checkbox"].neutral-check {
 .apply-to-row {
   display: flex;
   align-items: center;
-  gap: 8px;
+  gap: 6px;
   margin-bottom: 6px;
 }
 
@@ -88,7 +88,7 @@ input[type="checkbox"].neutral-check {
 }
 
 .apply-to-label {
-  margin-right: 4px;
+  margin-right: 0;
   font-weight: 500;
 }
 
@@ -161,8 +161,10 @@ input[type="checkbox"].neutral-check {
   border-color: #ff2121;
 }
 
+.likes-section.is-off .range-row,
 .likes-section.is-off .likes-input,
-.likes-section.is-off .hint {
+.likes-section.is-off .hint,
+.likes-section.is-off .error {
   display: none;
 }
 
@@ -176,6 +178,47 @@ input[type="checkbox"].neutral-check {
 
 .likes-section .mini-switch input:checked + .mini-track {
   background: #ff2121;
+}
+
+.range-row {
+  display: flex;
+  align-items: flex-end;
+  gap: 8px;
+  margin-top: 12px;
+}
+
+.range-row .narrow-input {
+  margin-top: 0;
+}
+
+.likes-section .field {
+  flex: 1;
+  min-width: 0;
+}
+
+.likes-section .field > label {
+  display: block;
+  font-size: 11px;
+  color: #8a9495;
+  margin-bottom: 4px;
+}
+
+.narrow-input.invalid {
+  border-color: #dc2626;
+  background: #fff5f5;
+}
+
+textarea::placeholder,
+.narrow-input::placeholder {
+  color: #929a9b;
+  opacity: 1;
+}
+
+.error {
+  font-size: 11px;
+  color: #dc2626;
+  margin: 5px 0 0;
+  line-height: 1.4;
 }
 
 .hint {
