@@ -1,0 +1,83 @@
+{
+  "extensionName": {
+    "message": "Filtered: ukrywaj oferty za pomocą filtrów wyszukiwania Vinted"
+  },
+  "extensionDescription": {
+    "message": "Ukrywaj niechciane marki i słowa kluczowe z wyników wyszukiwania Vinted oraz zawężaj je do wybranych ofert."
+  },
+  "enableHidingTerms": {
+    "message": "Przełącz ukrywanie fraz"
+  },
+  "hideListingsContaining": {
+    "message": "Ukryj oferty zawierające"
+  },
+  "hidePlaceholder": {
+    "message": "Shein, Primark, Y2K, Luźne..."
+  },
+  "applyToLabel": {
+    "message": "Zastosuj do:"
+  },
+  "applyToBrands": {
+    "message": "Marek"
+  },
+  "applyToTitles": {
+    "message": "Tytułów"
+  },
+  "hidePartialMatches": {
+    "message": "Ukryj częściowe dopasowania"
+  },
+  "enableTitleWhitelist": {
+    "message": "Przełącz filtr tytułów"
+  },
+  "narrowToSpecificTitles": {
+    "message": "Zawęź do konkretnych tytułów"
+  },
+  "narrowToTitlesContaining": {
+    "message": "Zawęź do tytułów zawierających"
+  },
+  "narrowPlaceholder": {
+    "message": "504, zestaw..."
+  },
+  "narrowHintEmpty": {
+    "message": "Jeszcze nie zawężono."
+  },
+  "narrowHintWithHidden": {
+    "message": "Ukryte frazy nadal są usuwane."
+  },
+  "narrowHintOnly": {
+    "message": "Zawężanie tylko do tytułów."
+  },
+  "enableFavouriteRange": {
+    "message": "Przełącz zakres polubień"
+  },
+  "hideByFavouriteCount": {
+    "message": "Ukryj według liczby polubień"
+  },
+  "minLabel": {
+    "message": "Min"
+  },
+  "maxLabel": {
+    "message": "Maks"
+  },
+  "minimumFavourites": {
+    "message": "Minimalna liczba polubień"
+  },
+  "maximumFavourites": {
+    "message": "Maksymalna liczba polubień"
+  },
+  "likesHint": {
+    "message": "Puste pole oznacza brak limitu."
+  },
+  "likesError": {
+    "message": "Min nie może być większe niż Maks."
+  },
+  "hideWardrobeSpotlight": {
+    "message": "Ukryj wyróżnione szafy"
+  },
+  "showItemTitles": {
+    "message": "Pokaż tytuły przedmiotów"
+  },
+  "viewSource": {
+    "message": "Zobacz kod źródłowy"
+  }
+}

@@ -1,0 +1,83 @@
+{
+  "extensionName": {
+    "message": "Filtered: piilota ilmoitukset Vinted-hakusuodattimilla"
+  },
+  "extensionDescription": {
+    "message": "Piilota ei-toivotut merkit ja avainsanat Vinted-hakutuloksista ja rajaa ne haluamiisi ilmoituksiin."
+  },
+  "enableHidingTerms": {
+    "message": "Vaihda piilotettavat termit"
+  },
+  "hideListingsContaining": {
+    "message": "Piilota ilmoitukset, joissa on"
+  },
+  "hidePlaceholder": {
+    "message": "Shein, Primark, Y2K, Väljä..."
+  },
+  "applyToLabel": {
+    "message": "Käytä:"
+  },
+  "applyToBrands": {
+    "message": "Merkit"
+  },
+  "applyToTitles": {
+    "message": "Otsikot"
+  },
+  "hidePartialMatches": {
+    "message": "Piilota osittaiset osumat"
+  },
+  "enableTitleWhitelist": {
+    "message": "Vaihda otsikkosuodatin"
+  },
+  "narrowToSpecificTitles": {
+    "message": "Rajaa tiettyihin otsikoihin"
+  },
+  "narrowToTitlesContaining": {
+    "message": "Rajaa otsikoihin, joissa on"
+  },
+  "narrowPlaceholder": {
+    "message": "504, paketti..."
+  },
+  "narrowHintEmpty": {
+    "message": "Ei vielä rajattu."
+  },
+  "narrowHintWithHidden": {
+    "message": "Piilotetut termit poistetaan silti."
+  },
+  "narrowHintOnly": {
+    "message": "Rajataan vain otsikoihin."
+  },
+  "enableFavouriteRange": {
+    "message": "Vaihda suosikkiväli"
+  },
+  "hideByFavouriteCount": {
+    "message": "Piilota suosikkimäärän mukaan"
+  },
+  "minLabel": {
+    "message": "Min"
+  },
+  "maxLabel": {
+    "message": "Maks"
+  },
+  "minimumFavourites": {
+    "message": "Vähintään suosikkeja"
+  },
+  "maximumFavourites": {
+    "message": "Enintään suosikkeja"
+  },
+  "likesHint": {
+    "message": "Tyhjä kenttä = ei rajaa."
+  },
+  "likesError": {
+    "message": "Min ei voi olla suurempi kuin Maks."
+  },
+  "hideWardrobeSpotlight": {
+    "message": "Piilota esitellyt vaatekaapit"
+  },
+  "showItemTitles": {
+    "message": "Näytä tuotteiden otsikot"
+  },
+  "viewSource": {
+    "message": "Näytä lähdekoodi"
+  }
+}

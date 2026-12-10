@@ -78,9 +78,16 @@ input[type="checkbox"].neutral-check {
 
 .apply-to-row {
   display: flex;
+  flex-wrap: wrap;
   align-items: center;
   gap: 6px;
   margin-bottom: 6px;
+}
+
+.apply-to-choice {
+  display: inline-flex;
+  align-items: center;
+  gap: 6px;
 }
 
 .apply-to-row input[type="checkbox"] {

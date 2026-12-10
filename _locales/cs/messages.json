@@ -1,0 +1,83 @@
+{
+  "extensionName": {
+    "message": "Filtered: skryjte nabídky pomocí filtrů vyhledávání Vinted"
+  },
+  "extensionDescription": {
+    "message": "Skryjte nechtěné značky a klíčová slova z výsledků vyhledávání na Vinted a omezte je na nabídky, které chcete."
+  },
+  "enableHidingTerms": {
+    "message": "Přepnout skrývání výrazů"
+  },
+  "hideListingsContaining": {
+    "message": "Skrýt nabídky obsahující"
+  },
+  "hidePlaceholder": {
+    "message": "Shein, Primark, Y2K, Volné..."
+  },
+  "applyToLabel": {
+    "message": "Použít na:"
+  },
+  "applyToBrands": {
+    "message": "Značky"
+  },
+  "applyToTitles": {
+    "message": "Názvy"
+  },
+  "hidePartialMatches": {
+    "message": "Skrýt částečné shody"
+  },
+  "enableTitleWhitelist": {
+    "message": "Přepnout filtr názvů"
+  },
+  "narrowToSpecificTitles": {
+    "message": "Omezit na konkrétní názvy"
+  },
+  "narrowToTitlesContaining": {
+    "message": "Omezit na názvy obsahující"
+  },
+  "narrowPlaceholder": {
+    "message": "504, sada..."
+  },
+  "narrowHintEmpty": {
+    "message": "Zatím neomezeno."
+  },
+  "narrowHintWithHidden": {
+    "message": "Skryté výrazy jsou stále odstraněny."
+  },
+  "narrowHintOnly": {
+    "message": "Omezení pouze na názvy."
+  },
+  "enableFavouriteRange": {
+    "message": "Přepnout rozsah oblíbených"
+  },
+  "hideByFavouriteCount": {
+    "message": "Skrýt podle počtu oblíbených"
+  },
+  "minLabel": {
+    "message": "Min"
+  },
+  "maxLabel": {
+    "message": "Max"
+  },
+  "minimumFavourites": {
+    "message": "Minimální počet oblíbených"
+  },
+  "maximumFavourites": {
+    "message": "Maximální počet oblíbených"
+  },
+  "likesHint": {
+    "message": "Prázdné pole znamená bez omezení."
+  },
+  "likesError": {
+    "message": "Min nemůže být větší než Max."
+  },
+  "hideWardrobeSpotlight": {
+    "message": "Skrýt doporučené šatníky"
+  },
+  "showItemTitles": {
+    "message": "Zobrazit názvy položek"
+  },
+  "viewSource": {
+    "message": "Zobrazit zdrojový kód"
+  }
+}

@@ -1,0 +1,83 @@
+{
+  "extensionName": {
+    "message": "Filtered: hirdetések elrejtése Vinted keresőszűrőkkel"
+  },
+  "extensionDescription": {
+    "message": "Rejtsd el a nem kívánt márkákat és kulcsszavakat a Vinted keresési találatokból, és szűkítsd a kívánt hirdetésekre."
+  },
+  "enableHidingTerms": {
+    "message": "Elrejtett kifejezések váltása"
+  },
+  "hideListingsContaining": {
+    "message": "Hirdetések elrejtése, amelyek tartalmazzák:"
+  },
+  "hidePlaceholder": {
+    "message": "Shein, Primark, Y2K, Bő..."
+  },
+  "applyToLabel": {
+    "message": "Vonatkozik:"
+  },
+  "applyToBrands": {
+    "message": "Márkák"
+  },
+  "applyToTitles": {
+    "message": "Címek"
+  },
+  "hidePartialMatches": {
+    "message": "Részleges egyezések elrejtése"
+  },
+  "enableTitleWhitelist": {
+    "message": "Címszűrő váltása"
+  },
+  "narrowToSpecificTitles": {
+    "message": "Szűkítés konkrét címekre"
+  },
+  "narrowToTitlesContaining": {
+    "message": "Szűkítés olyan címekre, amelyek tartalmazzák:"
+  },
+  "narrowPlaceholder": {
+    "message": "504, csomag..."
+  },
+  "narrowHintEmpty": {
+    "message": "Még nincs szűkítve."
+  },
+  "narrowHintWithHidden": {
+    "message": "Az elrejtett kifejezések továbbra is törlődnek."
+  },
+  "narrowHintOnly": {
+    "message": "Szűkítés csak címekre."
+  },
+  "enableFavouriteRange": {
+    "message": "Kedvencek tartományának váltása"
+  },
+  "hideByFavouriteCount": {
+    "message": "Elrejtés kedvencek száma alapján"
+  },
+  "minLabel": {
+    "message": "Min"
+  },
+  "maxLabel": {
+    "message": "Max"
+  },
+  "minimumFavourites": {
+    "message": "Minimum kedvencek"
+  },
+  "maximumFavourites": {
+    "message": "Maximum kedvencek"
+  },
+  "likesHint": {
+    "message": "Az üres mező korlátlant jelent."
+  },
+  "likesError": {
+    "message": "A Min nem lehet nagyobb, mint a Max."
+  },
+  "hideWardrobeSpotlight": {
+    "message": "Kiemelt gardróbok elrejtése"
+  },
+  "showItemTitles": {
+    "message": "Termékcímek megjelenítése"
+  },
+  "viewSource": {
+    "message": "Forráskód megtekintése"
+  }
+}

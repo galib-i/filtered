@@ -1,0 +1,83 @@
+{
+  "extensionName": {
+    "message": "Filtered: skjul annoncer med Vinted-søgefiltre"
+  },
+  "extensionDescription": {
+    "message": "Skjul uønskede mærker og søgeord fra dine Vinted-søgeresultater, og indsnævr dem til de annoncer, du ønsker."
+  },
+  "enableHidingTerms": {
+    "message": "Slå skjulte ord til/fra"
+  },
+  "hideListingsContaining": {
+    "message": "Skjul annoncer med"
+  },
+  "hidePlaceholder": {
+    "message": "Shein, Primark, Y2K, Løstsiddende..."
+  },
+  "applyToLabel": {
+    "message": "Anvend på:"
+  },
+  "applyToBrands": {
+    "message": "Mærker"
+  },
+  "applyToTitles": {
+    "message": "Titler"
+  },
+  "hidePartialMatches": {
+    "message": "Skjul delvise match"
+  },
+  "enableTitleWhitelist": {
+    "message": "Slå titelfilter til/fra"
+  },
+  "narrowToSpecificTitles": {
+    "message": "Indsnævr til bestemte titler"
+  },
+  "narrowToTitlesContaining": {
+    "message": "Indsnævr til titler med"
+  },
+  "narrowPlaceholder": {
+    "message": "504, pakke..."
+  },
+  "narrowHintEmpty": {
+    "message": "Intet indsnævret endnu."
+  },
+  "narrowHintWithHidden": {
+    "message": "Skjulte ord fjernes stadig."
+  },
+  "narrowHintOnly": {
+    "message": "Indsnævrer kun til titler."
+  },
+  "enableFavouriteRange": {
+    "message": "Slå favoritinterval til/fra"
+  },
+  "hideByFavouriteCount": {
+    "message": "Skjul efter antal favoritter"
+  },
+  "minLabel": {
+    "message": "Min"
+  },
+  "maxLabel": {
+    "message": "Maks"
+  },
+  "minimumFavourites": {
+    "message": "Minimum antal favoritter"
+  },
+  "maximumFavourites": {
+    "message": "Maksimum antal favoritter"
+  },
+  "likesHint": {
+    "message": "Tomt felt betyder ingen grænse."
+  },
+  "likesError": {
+    "message": "Min må ikke være større end Maks."
+  },
+  "hideWardrobeSpotlight": {
+    "message": "Skjul fremhævede garderober"
+  },
+  "showItemTitles": {
+    "message": "Vis varetitler"
+  },
+  "viewSource": {
+    "message": "Se kildekode"
+  }
+}

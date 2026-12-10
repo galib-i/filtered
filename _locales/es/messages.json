@@ -1,0 +1,83 @@
+{
+  "extensionName": {
+    "message": "Filtered: oculta anuncios con filtros de búsqueda en Vinted"
+  },
+  "extensionDescription": {
+    "message": "Oculta marcas y palabras clave no deseadas de tus resultados de búsqueda en Vinted y limítalos a los anuncios que quieres."
+  },
+  "enableHidingTerms": {
+    "message": "Activar o desactivar términos ocultos"
+  },
+  "hideListingsContaining": {
+    "message": "Ocultar anuncios que contengan"
+  },
+  "hidePlaceholder": {
+    "message": "Shein, Primark, Y2K, Holgado..."
+  },
+  "applyToLabel": {
+    "message": "Aplicar a:"
+  },
+  "applyToBrands": {
+    "message": "Marcas"
+  },
+  "applyToTitles": {
+    "message": "Títulos"
+  },
+  "hidePartialMatches": {
+    "message": "Ocultar coincidencias parciales"
+  },
+  "enableTitleWhitelist": {
+    "message": "Activar o desactivar filtro de títulos"
+  },
+  "narrowToSpecificTitles": {
+    "message": "Limitar a títulos específicos"
+  },
+  "narrowToTitlesContaining": {
+    "message": "Limitar a títulos que contengan"
+  },
+  "narrowPlaceholder": {
+    "message": "504, lote..."
+  },
+  "narrowHintEmpty": {
+    "message": "Sin filtros aún."
+  },
+  "narrowHintWithHidden": {
+    "message": "Los términos ocultos se siguen eliminando."
+  },
+  "narrowHintOnly": {
+    "message": "Limitando solo a títulos."
+  },
+  "enableFavouriteRange": {
+    "message": "Activar o desactivar rango de favoritos"
+  },
+  "hideByFavouriteCount": {
+    "message": "Ocultar por número de favoritos"
+  },
+  "minLabel": {
+    "message": "Mín"
+  },
+  "maxLabel": {
+    "message": "Máx"
+  },
+  "minimumFavourites": {
+    "message": "Mínimo de favoritos"
+  },
+  "maximumFavourites": {
+    "message": "Máximo de favoritos"
+  },
+  "likesHint": {
+    "message": "Si está vacío, no hay límite."
+  },
+  "likesError": {
+    "message": "Mín no puede ser mayor que Máx."
+  },
+  "hideWardrobeSpotlight": {
+    "message": "Ocultar armarios destacados"
+  },
+  "showItemTitles": {
+    "message": "Mostrar títulos de artículos"
+  },
+  "viewSource": {
+    "message": "Ver código fuente"
+  }
+}

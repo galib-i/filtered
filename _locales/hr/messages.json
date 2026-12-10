@@ -1,0 +1,83 @@
+{
+  "extensionName": {
+    "message": "Filtered: sakrij oglase pomoću Vinted filtara pretraživanja"
+  },
+  "extensionDescription": {
+    "message": "Sakrijte neželjene marke i ključne riječi iz rezultata pretraživanja na Vintedu i suzite ih na oglase koje želite."
+  },
+  "enableHidingTerms": {
+    "message": "Uključi/isključi skrivene pojmove"
+  },
+  "hideListingsContaining": {
+    "message": "Sakrij oglase koji sadrže"
+  },
+  "hidePlaceholder": {
+    "message": "Shein, Primark, Y2K, Široko..."
+  },
+  "applyToLabel": {
+    "message": "Primijeni na:"
+  },
+  "applyToBrands": {
+    "message": "Marke"
+  },
+  "applyToTitles": {
+    "message": "Naslove"
+  },
+  "hidePartialMatches": {
+    "message": "Sakrij djelomična podudaranja"
+  },
+  "enableTitleWhitelist": {
+    "message": "Uključi/isključi filtar naslova"
+  },
+  "narrowToSpecificTitles": {
+    "message": "Suzi na određene naslove"
+  },
+  "narrowToTitlesContaining": {
+    "message": "Suzi na naslove koji sadrže"
+  },
+  "narrowPlaceholder": {
+    "message": "504, paket..."
+  },
+  "narrowHintEmpty": {
+    "message": "Još nije suženo."
+  },
+  "narrowHintWithHidden": {
+    "message": "Skriveni pojmovi i dalje se uklanjaju."
+  },
+  "narrowHintOnly": {
+    "message": "Sužavanje samo na naslove."
+  },
+  "enableFavouriteRange": {
+    "message": "Uključi/isključi raspon favorita"
+  },
+  "hideByFavouriteCount": {
+    "message": "Sakrij prema broju favorita"
+  },
+  "minLabel": {
+    "message": "Min"
+  },
+  "maxLabel": {
+    "message": "Maks"
+  },
+  "minimumFavourites": {
+    "message": "Najmanje favorita"
+  },
+  "maximumFavourites": {
+    "message": "Najviše favorita"
+  },
+  "likesHint": {
+    "message": "Prazno polje znači bez ograničenja."
+  },
+  "likesError": {
+    "message": "Min ne može biti veće od Maks."
+  },
+  "hideWardrobeSpotlight": {
+    "message": "Sakrij istaknute ormare"
+  },
+  "showItemTitles": {
+    "message": "Prikaži naslove predmeta"
+  },
+  "viewSource": {
+    "message": "Pogledaj izvorni kod"
+  }
+}

@@ -1,0 +1,83 @@
+{
+  "extensionName": {
+    "message": "Filtered: verberg advertenties met Vinted-zoekfilters"
+  },
+  "extensionDescription": {
+    "message": "Verberg ongewenste merken en zoekwoorden uit je Vinted-zoekresultaten en beperk ze tot de advertenties die je wilt."
+  },
+  "enableHidingTerms": {
+    "message": "Verbergtermen in- of uitschakelen"
+  },
+  "hideListingsContaining": {
+    "message": "Verberg advertenties met"
+  },
+  "hidePlaceholder": {
+    "message": "Shein, Primark, Y2K, Ruimvallend..."
+  },
+  "applyToLabel": {
+    "message": "Toepassen op:"
+  },
+  "applyToBrands": {
+    "message": "Merken"
+  },
+  "applyToTitles": {
+    "message": "Titels"
+  },
+  "hidePartialMatches": {
+    "message": "Gedeeltelijke overeenkomsten verbergen"
+  },
+  "enableTitleWhitelist": {
+    "message": "Titelfilter in- of uitschakelen"
+  },
+  "narrowToSpecificTitles": {
+    "message": "Beperken tot specifieke titels"
+  },
+  "narrowToTitlesContaining": {
+    "message": "Beperken tot titels met"
+  },
+  "narrowPlaceholder": {
+    "message": "504, bundel..."
+  },
+  "narrowHintEmpty": {
+    "message": "Nog niets beperkt."
+  },
+  "narrowHintWithHidden": {
+    "message": "Verborgen termen blijven verwijderd."
+  },
+  "narrowHintOnly": {
+    "message": "Alleen beperken tot titels."
+  },
+  "enableFavouriteRange": {
+    "message": "Favorietenbereik in- of uitschakelen"
+  },
+  "hideByFavouriteCount": {
+    "message": "Verbergen op aantal favorieten"
+  },
+  "minLabel": {
+    "message": "Min"
+  },
+  "maxLabel": {
+    "message": "Max"
+  },
+  "minimumFavourites": {
+    "message": "Minimum aantal favorieten"
+  },
+  "maximumFavourites": {
+    "message": "Maximum aantal favorieten"
+  },
+  "likesHint": {
+    "message": "Leeg laten betekent geen limiet."
+  },
+  "likesError": {
+    "message": "Min mag niet groter zijn dan Max."
+  },
+  "hideWardrobeSpotlight": {
+    "message": "Kledingkasten in de kijker verbergen"
+  },
+  "showItemTitles": {
+    "message": "Artikeltitels tonen"
+  },
+  "viewSource": {
+    "message": "Broncode bekijken"
+  }
+}

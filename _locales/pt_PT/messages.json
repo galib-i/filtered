@@ -1,0 +1,83 @@
+{
+  "extensionName": {
+    "message": "Filtered: ocultar anúncios com filtros de pesquisa Vinted"
+  },
+  "extensionDescription": {
+    "message": "Oculta marcas e palavras-chave indesejadas dos teus resultados na Vinted e limita-os aos anúncios que pretendes."
+  },
+  "enableHidingTerms": {
+    "message": "Ativar ou desativar termos ocultos"
+  },
+  "hideListingsContaining": {
+    "message": "Ocultar anúncios com"
+  },
+  "hidePlaceholder": {
+    "message": "Shein, Primark, Y2K, Largo..."
+  },
+  "applyToLabel": {
+    "message": "Aplicar a:"
+  },
+  "applyToBrands": {
+    "message": "Marcas"
+  },
+  "applyToTitles": {
+    "message": "Títulos"
+  },
+  "hidePartialMatches": {
+    "message": "Ocultar correspondências parciais"
+  },
+  "enableTitleWhitelist": {
+    "message": "Ativar ou desativar filtro de títulos"
+  },
+  "narrowToSpecificTitles": {
+    "message": "Limitar a títulos específicos"
+  },
+  "narrowToTitlesContaining": {
+    "message": "Limitar a títulos com"
+  },
+  "narrowPlaceholder": {
+    "message": "504, conjunto..."
+  },
+  "narrowHintEmpty": {
+    "message": "Ainda sem filtros."
+  },
+  "narrowHintWithHidden": {
+    "message": "Os termos ocultos continuam removidos."
+  },
+  "narrowHintOnly": {
+    "message": "A limitar apenas a títulos."
+  },
+  "enableFavouriteRange": {
+    "message": "Ativar ou desativar intervalo de favoritos"
+  },
+  "hideByFavouriteCount": {
+    "message": "Ocultar por número de favoritos"
+  },
+  "minLabel": {
+    "message": "Mín"
+  },
+  "maxLabel": {
+    "message": "Máx"
+  },
+  "minimumFavourites": {
+    "message": "Mínimo de favoritos"
+  },
+  "maximumFavourites": {
+    "message": "Máximo de favoritos"
+  },
+  "likesHint": {
+    "message": "Deixar vazio para sem limite."
+  },
+  "likesError": {
+    "message": "Mín não pode ser maior que Máx."
+  },
+  "hideWardrobeSpotlight": {
+    "message": "Ocultar armários em destaque"
+  },
+  "showItemTitles": {
+    "message": "Mostrar títulos dos artigos"
+  },
+  "viewSource": {
+    "message": "Ver código-fonte"
+  }
+}

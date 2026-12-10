@@ -1,0 +1,83 @@
+{
+  "extensionName": {
+    "message": "Filtered: paslēpt sludinājumus ar Vinted meklēšanas filtriem"
+  },
+  "extensionDescription": {
+    "message": "Paslēpiet nevēlamus zīmolus un atslēgvārdus Vinted meklēšanas rezultātos un sašauriniet tos līdz vēlamajiem sludinājumiem."
+  },
+  "enableHidingTerms": {
+    "message": "Pārslēgt slēpjamos vārdus"
+  },
+  "hideListingsContaining": {
+    "message": "Paslēpt sludinājumus, kuros ir"
+  },
+  "hidePlaceholder": {
+    "message": "Shein, Primark, Y2K, Brīvs piegriezums..."
+  },
+  "applyToLabel": {
+    "message": "Piemērot:"
+  },
+  "applyToBrands": {
+    "message": "Zīmoliem"
+  },
+  "applyToTitles": {
+    "message": "Nosaukumiem"
+  },
+  "hidePartialMatches": {
+    "message": "Paslēpt daļējas atbilstības"
+  },
+  "enableTitleWhitelist": {
+    "message": "Pārslēgt nosaukumu filtru"
+  },
+  "narrowToSpecificTitles": {
+    "message": "Sašaurināt līdz noteiktiem nosaukumiem"
+  },
+  "narrowToTitlesContaining": {
+    "message": "Sašaurināt līdz nosaukumiem ar"
+  },
+  "narrowPlaceholder": {
+    "message": "504, komplekts..."
+  },
+  "narrowHintEmpty": {
+    "message": "Vēl nav sašaurināts."
+  },
+  "narrowHintWithHidden": {
+    "message": "Slēptie vārdi joprojām tiek noņemti."
+  },
+  "narrowHintOnly": {
+    "message": "Sašaurina tikai pēc nosaukumiem."
+  },
+  "enableFavouriteRange": {
+    "message": "Pārslēgt iecienīto diapazonu"
+  },
+  "hideByFavouriteCount": {
+    "message": "Paslēpt pēc iecienīto skaita"
+  },
+  "minLabel": {
+    "message": "Min"
+  },
+  "maxLabel": {
+    "message": "Maks"
+  },
+  "minimumFavourites": {
+    "message": "Minimālais iecienīto skaits"
+  },
+  "maximumFavourites": {
+    "message": "Maksimālais iecienīto skaits"
+  },
+  "likesHint": {
+    "message": "Ja tukšs – bez ierobežojuma."
+  },
+  "likesError": {
+    "message": "Min nevar būt lielāks par Maks."
+  },
+  "hideWardrobeSpotlight": {
+    "message": "Paslēpt izceltos skapjus"
+  },
+  "showItemTitles": {
+    "message": "Rādīt preču nosaukumus"
+  },
+  "viewSource": {
+    "message": "Skatīt pirmkodu"
+  }
+}

@@ -1,0 +1,83 @@
+{
+  "extensionName": {
+    "message": "Filtered: skrij oglase s filtri iskanja Vinted"
+  },
+  "extensionDescription": {
+    "message": "Skrijte neželene znamke in ključne besede iz rezultatov iskanja na Vintedu ter jih zožite na želene oglase."
+  },
+  "enableHidingTerms": {
+    "message": "Preklopi skrite izraze"
+  },
+  "hideListingsContaining": {
+    "message": "Skrij oglase, ki vsebujejo"
+  },
+  "hidePlaceholder": {
+    "message": "Shein, Primark, Y2K, Široko..."
+  },
+  "applyToLabel": {
+    "message": "Uporabi za:"
+  },
+  "applyToBrands": {
+    "message": "Znamke"
+  },
+  "applyToTitles": {
+    "message": "Naslove"
+  },
+  "hidePartialMatches": {
+    "message": "Skrij delna ujemanja"
+  },
+  "enableTitleWhitelist": {
+    "message": "Preklopi filter naslovov"
+  },
+  "narrowToSpecificTitles": {
+    "message": "Zoži na določene naslove"
+  },
+  "narrowToTitlesContaining": {
+    "message": "Zoži na naslove, ki vsebujejo"
+  },
+  "narrowPlaceholder": {
+    "message": "504, paket..."
+  },
+  "narrowHintEmpty": {
+    "message": "Še ni zoženo."
+  },
+  "narrowHintWithHidden": {
+    "message": "Skriti izrazi se še vedno odstranijo."
+  },
+  "narrowHintOnly": {
+    "message": "Zožitev samo na naslove."
+  },
+  "enableFavouriteRange": {
+    "message": "Preklopi razpon priljubljenih"
+  },
+  "hideByFavouriteCount": {
+    "message": "Skrij po številu priljubljenih"
+  },
+  "minLabel": {
+    "message": "Min"
+  },
+  "maxLabel": {
+    "message": "Maks"
+  },
+  "minimumFavourites": {
+    "message": "Najmanj priljubljenih"
+  },
+  "maximumFavourites": {
+    "message": "Največ priljubljenih"
+  },
+  "likesHint": {
+    "message": "Prazno polje pomeni brez omejitve."
+  },
+  "likesError": {
+    "message": "Min ne sme biti večji od Maks."
+  },
+  "hideWardrobeSpotlight": {
+    "message": "Skrij izpostavljene omare"
+  },
+  "showItemTitles": {
+    "message": "Prikaži naslove izdelkov"
+  },
+  "viewSource": {
+    "message": "Prikaži izvorno kodo"
+  }
+}

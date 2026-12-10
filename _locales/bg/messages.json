@@ -1,0 +1,83 @@
+{
+  "extensionName": {
+    "message": "Filtered: скриване на обяви с филтри за търсене във Vinted"
+  },
+  "extensionDescription": {
+    "message": "Скривайте нежелани марки и ключови думи от резултатите си във Vinted и ги ограничавайте до обявите, които искате."
+  },
+  "enableHidingTerms": {
+    "message": "Превключване на скритите думи"
+  },
+  "hideListingsContaining": {
+    "message": "Скриване на обяви, съдържащи"
+  },
+  "hidePlaceholder": {
+    "message": "Shein, Primark, Y2K, Широки..."
+  },
+  "applyToLabel": {
+    "message": "Приложи за:"
+  },
+  "applyToBrands": {
+    "message": "Марки"
+  },
+  "applyToTitles": {
+    "message": "Заглавия"
+  },
+  "hidePartialMatches": {
+    "message": "Скриване на частични съвпадения"
+  },
+  "enableTitleWhitelist": {
+    "message": "Превключване на филтъра за заглавия"
+  },
+  "narrowToSpecificTitles": {
+    "message": "Ограничаване до конкретни заглавия"
+  },
+  "narrowToTitlesContaining": {
+    "message": "Ограничаване до заглавия с"
+  },
+  "narrowPlaceholder": {
+    "message": "504, комплект..."
+  },
+  "narrowHintEmpty": {
+    "message": "Все още няма ограничения."
+  },
+  "narrowHintWithHidden": {
+    "message": "Скритите думи все още се премахват."
+  },
+  "narrowHintOnly": {
+    "message": "Ограничаване само по заглавия."
+  },
+  "enableFavouriteRange": {
+    "message": "Превключване на диапазона за любими"
+  },
+  "hideByFavouriteCount": {
+    "message": "Скриване по брой любими"
+  },
+  "minLabel": {
+    "message": "Мин"
+  },
+  "maxLabel": {
+    "message": "Макс"
+  },
+  "minimumFavourites": {
+    "message": "Минимум любими"
+  },
+  "maximumFavourites": {
+    "message": "Максимум любими"
+  },
+  "likesHint": {
+    "message": "Оставете празно за без ограничение."
+  },
+  "likesError": {
+    "message": "Мин не може да е повече от Макс."
+  },
+  "hideWardrobeSpotlight": {
+    "message": "Скриване на препоръчани гардероби"
+  },
+  "showItemTitles": {
+    "message": "Покажи заглавията"
+  },
+  "viewSource": {
+    "message": "Преглед на кода"
+  }
+}

@@ -1,0 +1,83 @@
+{
+  "extensionName": {
+    "message": "Filtered: hide listings with Vinted search filters"
+  },
+  "extensionDescription": {
+    "message": "Hide unwanted brands and keywords from your Vinted search results, and narrow them to the listings you want."
+  },
+  "enableHidingTerms": {
+    "message": "Toggle hiding terms"
+  },
+  "hideListingsContaining": {
+    "message": "Hide listings containing"
+  },
+  "hidePlaceholder": {
+    "message": "Shein, Primark, Y2K, Oversized..."
+  },
+  "applyToLabel": {
+    "message": "Apply to:"
+  },
+  "applyToBrands": {
+    "message": "Brands"
+  },
+  "applyToTitles": {
+    "message": "Titles"
+  },
+  "hidePartialMatches": {
+    "message": "Hide partial matches"
+  },
+  "enableTitleWhitelist": {
+    "message": "Toggle title whitelist"
+  },
+  "narrowToSpecificTitles": {
+    "message": "Narrow to specific titles"
+  },
+  "narrowToTitlesContaining": {
+    "message": "Narrow to titles containing"
+  },
+  "narrowPlaceholder": {
+    "message": "504, bundle..."
+  },
+  "narrowHintEmpty": {
+    "message": "Nothing narrowed yet."
+  },
+  "narrowHintWithHidden": {
+    "message": "Hidden terms are still removed."
+  },
+  "narrowHintOnly": {
+    "message": "Only narrowing to titles."
+  },
+  "enableFavouriteRange": {
+    "message": "Toggle favourite range"
+  },
+  "hideByFavouriteCount": {
+    "message": "Hide by favourite count"
+  },
+  "minLabel": {
+    "message": "Min"
+  },
+  "maxLabel": {
+    "message": "Max"
+  },
+  "minimumFavourites": {
+    "message": "Minimum favourites"
+  },
+  "maximumFavourites": {
+    "message": "Maximum favourites"
+  },
+  "likesHint": {
+    "message": "Empty means no limit."
+  },
+  "likesError": {
+    "message": "Min can’t be more than Max."
+  },
+  "hideWardrobeSpotlight": {
+    "message": "Hide wardrobe spotlight"
+  },
+  "showItemTitles": {
+    "message": "Show item titles"
+  },
+  "viewSource": {
+    "message": "View source"
+  }
+}

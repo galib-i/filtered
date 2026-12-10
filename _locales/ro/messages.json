@@ -1,0 +1,83 @@
+{
+  "extensionName": {
+    "message": "Filtered: ascunde anunțuri cu filtrele de căutare Vinted"
+  },
+  "extensionDescription": {
+    "message": "Ascunde mărcile și cuvintele cheie nedorite din rezultatele căutării pe Vinted și restrânge-le la anunțurile dorite."
+  },
+  "enableHidingTerms": {
+    "message": "Comută termenii ascunși"
+  },
+  "hideListingsContaining": {
+    "message": "Ascunde anunțurile care conțin"
+  },
+  "hidePlaceholder": {
+    "message": "Shein, Primark, Y2K, Larg..."
+  },
+  "applyToLabel": {
+    "message": "Aplică la:"
+  },
+  "applyToBrands": {
+    "message": "Mărci"
+  },
+  "applyToTitles": {
+    "message": "Titluri"
+  },
+  "hidePartialMatches": {
+    "message": "Ascunde potrivirile parțiale"
+  },
+  "enableTitleWhitelist": {
+    "message": "Comută filtrul de titluri"
+  },
+  "narrowToSpecificTitles": {
+    "message": "Restrânge la titluri specifice"
+  },
+  "narrowToTitlesContaining": {
+    "message": "Restrânge la titluri care conțin"
+  },
+  "narrowPlaceholder": {
+    "message": "504, pachet..."
+  },
+  "narrowHintEmpty": {
+    "message": "Nimic restrâns încă."
+  },
+  "narrowHintWithHidden": {
+    "message": "Termenii ascunși sunt în continuare eliminați."
+  },
+  "narrowHintOnly": {
+    "message": "Restrângere doar la titluri."
+  },
+  "enableFavouriteRange": {
+    "message": "Comută intervalul de favorite"
+  },
+  "hideByFavouriteCount": {
+    "message": "Ascunde după numărul de favorite"
+  },
+  "minLabel": {
+    "message": "Min"
+  },
+  "maxLabel": {
+    "message": "Max"
+  },
+  "minimumFavourites": {
+    "message": "Minim favorite"
+  },
+  "maximumFavourites": {
+    "message": "Maxim favorite"
+  },
+  "likesHint": {
+    "message": "Necompletat = fără limită."
+  },
+  "likesError": {
+    "message": "Min nu poate fi mai mare decât Max."
+  },
+  "hideWardrobeSpotlight": {
+    "message": "Ascunde garderobele promovate"
+  },
+  "showItemTitles": {
+    "message": "Afișează titlurile articolelor"
+  },
+  "viewSource": {
+    "message": "Vezi codul sursă"
+  }
+}

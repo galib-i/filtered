@@ -1,7 +1,8 @@
 {
-  "name": "Filtered: clean up Vinted search results",
-  "description": "Clean up your Vinted search results.",
-  "version": "1.3.2",
+  "name": "__MSG_extensionName__",
+  "description": "__MSG_extensionDescription__",
+  "default_locale": "en_GB",
+  "version": "1.3.3",
   "manifest_version": 3,
   "background": {
     "service_worker": "background.js",
@@ -26,7 +27,6 @@
         "*://*.vinted.at/*",
         "*://*.vinted.be/*",
         "*://*.vinted.bg/*",
-        "*://*.vinted.ca/*",
         "*://*.vinted.com/*",
         "*://*.vinted.com.au/*",
         "*://*.vinted.co.uk/*",
@@ -61,7 +61,6 @@
     "*://*.vinted.at/*",
     "*://*.vinted.be/*",
     "*://*.vinted.bg/*",
-    "*://*.vinted.ca/*",
     "*://*.vinted.com/*",
     "*://*.vinted.com.au/*",
     "*://*.vinted.co.uk/*",

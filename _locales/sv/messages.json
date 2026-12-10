@@ -1,0 +1,83 @@
+{
+  "extensionName": {
+    "message": "Filtered: dölj annonser med Vinteds sökfilter"
+  },
+  "extensionDescription": {
+    "message": "Dölj oönskade märken och sökord från dina sökresultat på Vinted och begränsa dem till annonserna du vill ha."
+  },
+  "enableHidingTerms": {
+    "message": "Växla dolda termer"
+  },
+  "hideListingsContaining": {
+    "message": "Dölj annonser som innehåller"
+  },
+  "hidePlaceholder": {
+    "message": "Shein, Primark, Y2K, Rymlig..."
+  },
+  "applyToLabel": {
+    "message": "Tillämpa på:"
+  },
+  "applyToBrands": {
+    "message": "Märken"
+  },
+  "applyToTitles": {
+    "message": "Titlar"
+  },
+  "hidePartialMatches": {
+    "message": "Dölj delvisa träffar"
+  },
+  "enableTitleWhitelist": {
+    "message": "Växla titelfilter"
+  },
+  "narrowToSpecificTitles": {
+    "message": "Begränsa till specifika titlar"
+  },
+  "narrowToTitlesContaining": {
+    "message": "Begränsa till titlar som innehåller"
+  },
+  "narrowPlaceholder": {
+    "message": "504, paket..."
+  },
+  "narrowHintEmpty": {
+    "message": "Inget begränsat ännu."
+  },
+  "narrowHintWithHidden": {
+    "message": "Dolda termer tas fortfarande bort."
+  },
+  "narrowHintOnly": {
+    "message": "Begränsar endast till titlar."
+  },
+  "enableFavouriteRange": {
+    "message": "Växla favoritintervall"
+  },
+  "hideByFavouriteCount": {
+    "message": "Dölj efter antal favoriter"
+  },
+  "minLabel": {
+    "message": "Min"
+  },
+  "maxLabel": {
+    "message": "Max"
+  },
+  "minimumFavourites": {
+    "message": "Minsta antal favoriter"
+  },
+  "maximumFavourites": {
+    "message": "Högsta antal favoriter"
+  },
+  "likesHint": {
+    "message": "Lämna tomt för ingen gräns."
+  },
+  "likesError": {
+    "message": "Min får inte vara större än Max."
+  },
+  "hideWardrobeSpotlight": {
+    "message": "Dölj utvalda garderober"
+  },
+  "showItemTitles": {
+    "message": "Visa artikeltitlar"
+  },
+  "viewSource": {
+    "message": "Visa källkod"
+  }
+}

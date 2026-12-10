@@ -1,0 +1,83 @@
+{
+  "extensionName": {
+    "message": "Filtered: απόκρυψη αγγελιών με φίλτρα αναζήτησης Vinted"
+  },
+  "extensionDescription": {
+    "message": "Αποκρύψτε ανεπιθύμητες μάρκες και λέξεις-κλειδιά από τα αποτελέσματα αναζήτησης στο Vinted και περιορίστε τα στις αγγελίες που θέλετε."
+  },
+  "enableHidingTerms": {
+    "message": "Εναλλαγή όρων απόκρυψης"
+  },
+  "hideListingsContaining": {
+    "message": "Απόκρυψη αγγελιών με"
+  },
+  "hidePlaceholder": {
+    "message": "Shein, Primark, Y2K, Φαρδύ..."
+  },
+  "applyToLabel": {
+    "message": "Εφαρμογή σε:"
+  },
+  "applyToBrands": {
+    "message": "Μάρκες"
+  },
+  "applyToTitles": {
+    "message": "Τίτλους"
+  },
+  "hidePartialMatches": {
+    "message": "Απόκρυψη μερικών αντιστοιχιών"
+  },
+  "enableTitleWhitelist": {
+    "message": "Εναλλαγή φίλτρου τίτλων"
+  },
+  "narrowToSpecificTitles": {
+    "message": "Περιορισμός σε συγκεκριμένους τίτλους"
+  },
+  "narrowToTitlesContaining": {
+    "message": "Μόνο τίτλοι με"
+  },
+  "narrowPlaceholder": {
+    "message": "504, πακέτο..."
+  },
+  "narrowHintEmpty": {
+    "message": "Κανένας περιορισμός ακόμη."
+  },
+  "narrowHintWithHidden": {
+    "message": "Οι κρυφοί όροι εξακολουθούν να αφαιρούνται."
+  },
+  "narrowHintOnly": {
+    "message": "Περιορισμός μόνο σε τίτλους."
+  },
+  "enableFavouriteRange": {
+    "message": "Εναλλαγή εύρους αγαπημένων"
+  },
+  "hideByFavouriteCount": {
+    "message": "Απόκρυψη βάσει αγαπημένων"
+  },
+  "minLabel": {
+    "message": "Ελάχ."
+  },
+  "maxLabel": {
+    "message": "Μέγ."
+  },
+  "minimumFavourites": {
+    "message": "Ελάχιστα αγαπημένα"
+  },
+  "maximumFavourites": {
+    "message": "Μέγιστα αγαπημένα"
+  },
+  "likesHint": {
+    "message": "Αν μείνει κενό, δεν υπάρχει όριο."
+  },
+  "likesError": {
+    "message": "Το Ελάχ. δεν μπορεί να είναι μεγαλύτερο από το Μέγ."
+  },
+  "hideWardrobeSpotlight": {
+    "message": "Απόκρυψη προβεβλημένων ντουλαπών"
+  },
+  "showItemTitles": {
+    "message": "Εμφάνιση τίτλων ειδών"
+  },
+  "viewSource": {
+    "message": "Προβολή πηγαίου κώδικα"
+  }
+}

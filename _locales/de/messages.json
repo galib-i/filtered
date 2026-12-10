@@ -1,0 +1,83 @@
+{
+  "extensionName": {
+    "message": "Filtered: Artikel mit Vinted-Suchfiltern ausblenden"
+  },
+  "extensionDescription": {
+    "message": "Blende unerwünschte Marken und Schlagwörter in deinen Vinted-Suchergebnissen aus und grenze sie auf gewünschte Artikel ein."
+  },
+  "enableHidingTerms": {
+    "message": "Ausblendebegriffe umschalten"
+  },
+  "hideListingsContaining": {
+    "message": "Artikel ausblenden mit"
+  },
+  "hidePlaceholder": {
+    "message": "Shein, Primark, Y2K, Weit..."
+  },
+  "applyToLabel": {
+    "message": "Anwenden auf:"
+  },
+  "applyToBrands": {
+    "message": "Marken"
+  },
+  "applyToTitles": {
+    "message": "Titel"
+  },
+  "hidePartialMatches": {
+    "message": "Teilübereinstimmungen ausblenden"
+  },
+  "enableTitleWhitelist": {
+    "message": "Titelfilter umschalten"
+  },
+  "narrowToSpecificTitles": {
+    "message": "Auf bestimmte Titel eingrenzen"
+  },
+  "narrowToTitlesContaining": {
+    "message": "Eingrenzen auf Titel mit"
+  },
+  "narrowPlaceholder": {
+    "message": "504, Paket..."
+  },
+  "narrowHintEmpty": {
+    "message": "Noch nicht eingegrenzt."
+  },
+  "narrowHintWithHidden": {
+    "message": "Ausgeblendete Begriffe bleiben entfernt."
+  },
+  "narrowHintOnly": {
+    "message": "Nur auf Titel eingegrenzt."
+  },
+  "enableFavouriteRange": {
+    "message": "Favoritenbereich umschalten"
+  },
+  "hideByFavouriteCount": {
+    "message": "Nach Favoritenanzahl ausblenden"
+  },
+  "minLabel": {
+    "message": "Min"
+  },
+  "maxLabel": {
+    "message": "Max"
+  },
+  "minimumFavourites": {
+    "message": "Mindestanzahl Favoriten"
+  },
+  "maximumFavourites": {
+    "message": "Höchstanzahl Favoriten"
+  },
+  "likesHint": {
+    "message": "Leer bedeutet kein Limit."
+  },
+  "likesError": {
+    "message": "Min darf nicht größer als Max sein."
+  },
+  "hideWardrobeSpotlight": {
+    "message": "Kleiderschrank-Spotlight ausblenden"
+  },
+  "showItemTitles": {
+    "message": "Artikeltitel anzeigen"
+  },
+  "viewSource": {
+    "message": "Quellcode ansehen"
+  }
+}

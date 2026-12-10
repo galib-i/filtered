@@ -1,0 +1,83 @@
+{
+  "extensionName": {
+    "message": "Filtered: nascondi annunci con i filtri di ricerca Vinted"
+  },
+  "extensionDescription": {
+    "message": "Nascondi marchi e parole chiave indesiderati dai risultati di ricerca su Vinted e limita la vista agli annunci che desideri."
+  },
+  "enableHidingTerms": {
+    "message": "Attiva o disattiva termini da nascondere"
+  },
+  "hideListingsContaining": {
+    "message": "Nascondi annunci contenenti"
+  },
+  "hidePlaceholder": {
+    "message": "Shein, Primark, Y2K, Ampio..."
+  },
+  "applyToLabel": {
+    "message": "Applica a:"
+  },
+  "applyToBrands": {
+    "message": "Marchi"
+  },
+  "applyToTitles": {
+    "message": "Titoli"
+  },
+  "hidePartialMatches": {
+    "message": "Nascondi corrispondenze parziali"
+  },
+  "enableTitleWhitelist": {
+    "message": "Attiva o disattiva filtro titoli"
+  },
+  "narrowToSpecificTitles": {
+    "message": "Limita a titoli specifici"
+  },
+  "narrowToTitlesContaining": {
+    "message": "Limita a titoli contenenti"
+  },
+  "narrowPlaceholder": {
+    "message": "504, set..."
+  },
+  "narrowHintEmpty": {
+    "message": "Nessun filtro attivo."
+  },
+  "narrowHintWithHidden": {
+    "message": "I termini nascosti vengono comunque rimossi."
+  },
+  "narrowHintOnly": {
+    "message": "Solo filtro sui titoli."
+  },
+  "enableFavouriteRange": {
+    "message": "Attiva o disattiva intervallo preferiti"
+  },
+  "hideByFavouriteCount": {
+    "message": "Nascondi per numero di preferiti"
+  },
+  "minLabel": {
+    "message": "Min"
+  },
+  "maxLabel": {
+    "message": "Max"
+  },
+  "minimumFavourites": {
+    "message": "Preferiti minimi"
+  },
+  "maximumFavourites": {
+    "message": "Preferiti massimi"
+  },
+  "likesHint": {
+    "message": "Lascia vuoto per nessun limite."
+  },
+  "likesError": {
+    "message": "Min non può essere maggiore di Max."
+  },
+  "hideWardrobeSpotlight": {
+    "message": "Nascondi armadi in evidenza"
+  },
+  "showItemTitles": {
+    "message": "Mostra titoli degli articoli"
+  },
+  "viewSource": {
+    "message": "Vedi codice sorgente"
+  }
+}

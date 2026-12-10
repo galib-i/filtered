@@ -1,0 +1,83 @@
+{
+  "extensionName": {
+    "message": "Filtered: slėpti skelbimus su Vinted paieškos filtrais"
+  },
+  "extensionDescription": {
+    "message": "Slėpkite nepageidaujamus prekės ženklus ir raktažodžius Vinted paieškos rezultatuose bei susiaurinkite juos iki norimų skelbimų."
+  },
+  "enableHidingTerms": {
+    "message": "Perjungti slepiamus žodžius"
+  },
+  "hideListingsContaining": {
+    "message": "Slėpti skelbimus, kuriuose yra"
+  },
+  "hidePlaceholder": {
+    "message": "Shein, Primark, Y2K, Platus..."
+  },
+  "applyToLabel": {
+    "message": "Taikyti:"
+  },
+  "applyToBrands": {
+    "message": "Prekės ženklams"
+  },
+  "applyToTitles": {
+    "message": "Pavadinimams"
+  },
+  "hidePartialMatches": {
+    "message": "Slėpti dalinius atitikmenis"
+  },
+  "enableTitleWhitelist": {
+    "message": "Perjungti pavadinimų filtrą"
+  },
+  "narrowToSpecificTitles": {
+    "message": "Susiaurinti iki konkrečių pavadinimų"
+  },
+  "narrowToTitlesContaining": {
+    "message": "Susiaurinti iki pavadinimų su"
+  },
+  "narrowPlaceholder": {
+    "message": "504, rinkinys..."
+  },
+  "narrowHintEmpty": {
+    "message": "Dar nesusiaurinta."
+  },
+  "narrowHintWithHidden": {
+    "message": "Slepiami žodžiai vis tiek pašalinami."
+  },
+  "narrowHintOnly": {
+    "message": "Susiaurinama tik pagal pavadinimus."
+  },
+  "enableFavouriteRange": {
+    "message": "Perjungti mėgstamų intervalą"
+  },
+  "hideByFavouriteCount": {
+    "message": "Slėpti pagal mėgstamų skaičių"
+  },
+  "minLabel": {
+    "message": "Min"
+  },
+  "maxLabel": {
+    "message": "Maks"
+  },
+  "minimumFavourites": {
+    "message": "Minimalus mėgstamų skaičius"
+  },
+  "maximumFavourites": {
+    "message": "Maksimalus mėgstamų skaičius"
+  },
+  "likesHint": {
+    "message": "Palikus tuščią – be limito."
+  },
+  "likesError": {
+    "message": "Min negali būti daugiau nei Maks."
+  },
+  "hideWardrobeSpotlight": {
+    "message": "Slėpti išryškintas spintas"
+  },
+  "showItemTitles": {
+    "message": "Rodyti prekių pavadinimus"
+  },
+  "viewSource": {
+    "message": "Peržiūrėti kodą"
+  }
+}

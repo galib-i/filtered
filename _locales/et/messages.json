@@ -1,0 +1,83 @@
+{
+  "extensionName": {
+    "message": "Filtered: peida kuulutused Vintedi otsingufiltritega"
+  },
+  "extensionDescription": {
+    "message": "Peida soovimatud brändid ja märksõnad Vintedi otsingutulemustest ning kitsenda need soovitud kuulutustele."
+  },
+  "enableHidingTerms": {
+    "message": "Lülita peidetavad sõnad sisse/välja"
+  },
+  "hideListingsContaining": {
+    "message": "Peida kuulutused, mis sisaldavad:"
+  },
+  "hidePlaceholder": {
+    "message": "Shein, Primark, Y2K, Lohvakas..."
+  },
+  "applyToLabel": {
+    "message": "Rakenda:"
+  },
+  "applyToBrands": {
+    "message": "Brändid"
+  },
+  "applyToTitles": {
+    "message": "Pealkirjad"
+  },
+  "hidePartialMatches": {
+    "message": "Peida osalised vasted"
+  },
+  "enableTitleWhitelist": {
+    "message": "Lülita pealkirjafilter sisse/välja"
+  },
+  "narrowToSpecificTitles": {
+    "message": "Kitsenda kindlatele pealkirjadele"
+  },
+  "narrowToTitlesContaining": {
+    "message": "Kitsenda pealkirjadele, mis sisaldavad:"
+  },
+  "narrowPlaceholder": {
+    "message": "504, komplekt..."
+  },
+  "narrowHintEmpty": {
+    "message": "Pole veel kitsendatud."
+  },
+  "narrowHintWithHidden": {
+    "message": "Peidetud sõnad eemaldatakse endiselt."
+  },
+  "narrowHintOnly": {
+    "message": "Kitsendatakse ainult pealkirjadele."
+  },
+  "enableFavouriteRange": {
+    "message": "Lülita lemmikute vahemik sisse/välja"
+  },
+  "hideByFavouriteCount": {
+    "message": "Peida lemmikute arvu järgi"
+  },
+  "minLabel": {
+    "message": "Min"
+  },
+  "maxLabel": {
+    "message": "Maks"
+  },
+  "minimumFavourites": {
+    "message": "Minimaalne lemmikute arv"
+  },
+  "maximumFavourites": {
+    "message": "Maksimaalne lemmikute arv"
+  },
+  "likesHint": {
+    "message": "Kui on tühi, piirangut pole."
+  },
+  "likesError": {
+    "message": "Min ei saa olla suurem kui Maks."
+  },
+  "hideWardrobeSpotlight": {
+    "message": "Peida esiletõstetud riidekapid"
+  },
+  "showItemTitles": {
+    "message": "Näita esemete pealkirju"
+  },
+  "viewSource": {
+    "message": "Vaata lähtekoodi"
+  }
+}

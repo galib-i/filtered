@@ -1,0 +1,83 @@
+{
+  "extensionName": {
+    "message": "Filtered: masquer des annonces avec les filtres Vinted"
+  },
+  "extensionDescription": {
+    "message": "Masquez les marques et mots-clés indésirables de vos résultats Vinted et limitez-les aux annonces que vous voulez."
+  },
+  "enableHidingTerms": {
+    "message": "Activer ou désactiver les termes à masquer"
+  },
+  "hideListingsContaining": {
+    "message": "Masquer les annonces contenant"
+  },
+  "hidePlaceholder": {
+    "message": "Shein, Primark, Y2K, Ample..."
+  },
+  "applyToLabel": {
+    "message": "Appliquer à :"
+  },
+  "applyToBrands": {
+    "message": "Marques"
+  },
+  "applyToTitles": {
+    "message": "Titres"
+  },
+  "hidePartialMatches": {
+    "message": "Masquer les correspondances partielles"
+  },
+  "enableTitleWhitelist": {
+    "message": "Activer ou désactiver le filtre de titres"
+  },
+  "narrowToSpecificTitles": {
+    "message": "Limiter à des titres précis"
+  },
+  "narrowToTitlesContaining": {
+    "message": "Limiter aux titres contenant"
+  },
+  "narrowPlaceholder": {
+    "message": "504, lot..."
+  },
+  "narrowHintEmpty": {
+    "message": "Aucun filtre actif."
+  },
+  "narrowHintWithHidden": {
+    "message": "Les termes masqués restent supprimés."
+  },
+  "narrowHintOnly": {
+    "message": "Filtrage par titres uniquement."
+  },
+  "enableFavouriteRange": {
+    "message": "Activer ou désactiver la plage de favoris"
+  },
+  "hideByFavouriteCount": {
+    "message": "Masquer par nombre de favoris"
+  },
+  "minLabel": {
+    "message": "Min"
+  },
+  "maxLabel": {
+    "message": "Max"
+  },
+  "minimumFavourites": {
+    "message": "Minimum de favoris"
+  },
+  "maximumFavourites": {
+    "message": "Maximum de favoris"
+  },
+  "likesHint": {
+    "message": "Laisser vide pour aucune limite."
+  },
+  "likesError": {
+    "message": "Min ne peut pas dépasser Max."
+  },
+  "hideWardrobeSpotlight": {
+    "message": "Masquer les dressings en vitrine"
+  },
+  "showItemTitles": {
+    "message": "Afficher les titres des articles"
+  },
+  "viewSource": {
+    "message": "Voir le code source"
+  }
+}

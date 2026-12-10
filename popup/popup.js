@@ -16,7 +16,30 @@ const countTerms = (input) =>
     // Single characters are ignored by the filters, so don't count them
     .filter((term) => term.length >= 2).length;
 
+const t = (key, fallback = "") =>
+  (typeof chrome !== "undefined" && chrome.i18n?.getMessage?.(key)) || fallback;
+
+const applyTranslations = () => {
+  document.querySelectorAll("[data-i18n]").forEach((node) => {
+    const msg = t(node.dataset.i18n);
+    if (msg) node.textContent = msg;
+  });
+  document.querySelectorAll("[data-i18n-placeholder]").forEach((node) => {
+    const msg = t(node.dataset.i18nPlaceholder);
+    if (msg) node.placeholder = msg;
+  });
+  document.querySelectorAll("[data-i18n-title]").forEach((node) => {
+    const msg = t(node.dataset.i18nTitle);
+    if (msg) node.title = msg;
+  });
+  document.querySelectorAll("[data-i18n-aria-label]").forEach((node) => {
+    const msg = t(node.dataset.i18nAriaLabel);
+    if (msg) node.setAttribute("aria-label", msg);
+  });
+};
+
 document.addEventListener("DOMContentLoaded", () => {
+  applyTranslations();
   const el = (id) => document.getElementById(id);
 
   const negativeBrandsTextarea = el("negativeBrands");
@@ -52,10 +75,10 @@ document.addEventListener("DOMContentLoaded", () => {
     narrowHint.innerText = !enableNarrowToTitlesCheckbox.checked
       ? ""
       : narrowTerms === 0
-        ? "Nothing narrowed yet"
+        ? t("narrowHintEmpty", "Nothing narrowed yet")
         : enableHideFiltersCheckbox.checked && hiddenTerms > 0
-          ? "Hidden terms are still removed"
-          : "Only narrowing to titles";
+          ? t("narrowHintWithHidden", "Hidden terms are still removed")
+          : t("narrowHintOnly", "Only narrowing to titles");
   };
 
   const renderHide = () => {
@@ -69,7 +92,9 @@ document.addEventListener("DOMContentLoaded", () => {
     const enabled = enableNarrowToTitlesCheckbox.checked;
     narrowSection.classList.toggle("is-off", !enabled);
     narrowToTitlesInput.disabled = !enabled;
-    narrowLabel.innerText = enabled ? "Narrow to titles containing" : "Narrow to specific titles";
+    narrowLabel.innerText = enabled
+      ? t("narrowToTitlesContaining", "Narrow to titles containing")
+      : t("narrowToSpecificTitles", "Narrow to specific titles");
     renderCounts();
   };
 
