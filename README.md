@@ -1,40 +1,45 @@
 # Filtered
 
+Clean up your Vinted search results.
 
 <div align="center">
   <video src="https://github.com/user-attachments/assets/5c21aef8-3cbc-42db-883b-0774c0d66333" width="800" controls></video>
 </div>
 
+
 > [!NOTE]
-> Supports all countries (domains).
+> Works on all Vinted country domains. No data collected. Independent, not affiliated with Vinted.
 
 > [!IMPORTANT]
-> This extension only changes what you see on screen. It relies on user-made titles and may break if layouts are updated - please report any issues.
+> This extension only changes what you see on screen. Filters rely on sellers' titles and may break if Vinted's layout changes. Found a bug or have a suggestion? [Open an issue](https://github.com/galib-i/filtered/issues).
 
 - Hide items from unwanted brands.
 - Hide items by title keywords.
-- Narrow results to the titles you want, hiding everything else.
-- Hide items by the number of favourites.
+- Narrow results to the titles you want.
+- Hide items with too few or too many favourites.
 - Hide wardrobe spotlights.
-- Display item titles directly, without needing to click on them.
+- Show item titles without clicking.
+
+<div align="center">
+  <img height="400" alt="Filtered popup showing brand and keyword filter settings" src="https://github.com/user-attachments/assets/0b83a114-4d22-4338-9fed-4d81228444a1" />
+</div>
 
 ## Get Started
 
-For a Chromium-based browser (e.g. Brave, Google Chrome), you can [download from the Chrome Web Store](https://chromewebstore.google.com/detail/filtered/bhcdiggpokngbonamlfgihnkjdeepmdg).
-For a Firefox-based browser (e.g. LibreWolf, Zen), you can [download from Firefox Add-ons](https://addons.mozilla.org/en-GB/firefox/addon/filtered/).
+**Chromium browsers** (e.g. Brave, Microsoft Edge, Google Chrome): [Chrome Web Store](https://chromewebstore.google.com/detail/filtered/bhcdiggpokngbonamlfgihnkjdeepmdg).</br>
+**Firefox browsers** (e.g. LibreWolf, Zen): [Firefox Add-ons](https://addons.mozilla.org/en-GB/firefox/addon/filtered/).
 
 Or, manually:
 
-Clone or [download](https://github.com/galib-i/filtered/releases/latest)
-(and unzip) this repository, then load it into your browser:
+Clone or [download](https://github.com/galib-i/filtered/releases/latest) and unzip this repository, then load it into your browser:
 
-For Chromium-based browsers:
+**Chromium:**
 
 1. Open your browser's extensions page (`chrome://extensions/`).
 2. Toggle the "Developer mode" switch in the top right corner.
 3. Click "Load unpacked" and select this project's folder.
 
-For Firefox-based browsers:
+**Firefox:**
 
 1. Open `about:debugging` in your browser.
 2. Click "This Firefox" in the left sidebar.
