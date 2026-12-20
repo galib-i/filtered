@@ -1,17 +1,30 @@
 const BRAND_SELECTORS = '[data-testid$="--description-title"]'; // Titles only: size and condition share this selector
-const FAVOURITE_COUNT_SELECTOR = '[data-testid="favourite-count-text"]';
+const FAVOURITE_COUNT_SELECTOR =
+  '[data-testid="favourite-count-text"], [data-testid$="--favourite"]';
 const ITEM_CONTAINER_SELECTORS =
-  "[class*='homepage-blocks__item'], [class*='feed-grid__item']:not([class*='feed-grid__item--full-row']):not([class*='feed-grid__item-content']):not([class*='feed-grid__item-inner']), [class*='item-view-items__item']";
-// Search pages mark the spotlight full-row; the homepage uses closet-promotion within a homepage-block
+  "[data-testid='grid-item'], [data-testid='catalog-blocks-grid'] > div, [class*='homepage-blocks__item'], [class*='feed-grid__item']:not([class*='feed-grid__item--full-row']):not([class*='feed-grid__item-content']):not([class*='feed-grid__item-inner']), [class*='item-view-items__item']";
+// Search pages mark the spotlight full-row; the homepage uses closet-promotion with or without a homepage-block
 const WARDROBE_SPOTLIGHT_SELECTOR =
-  "[class*='feed-grid__item--full-row'], [data-testid='homepage-block']:has([data-testid^='closet-promotion-'])";
+  "[class*='feed-grid__item--full-row'], [data-testid='homepage-block']:has([data-testid^='closet-promotion-']), div[data-testid^='closet-promotion-']:not([data-testid*='--']):not([data-testid='closet-promotion-banner'])";
 const ITEM_TITLE_SELECTORS =
   "[class*='new-item-box__container'], [class*='feed-grid__item-content'], [class*='item-view-items__item']";
 
 let settings = { ...DEFAULT_SETTINGS };
 
 // Alt reads "title, size, condition": first field only, so size and condition never match
-const titleFromAlt = (img) => (img?.alt ? img.alt.split(",")[0].trim() : "");
+// When signed-in feeds leave img.alt empty and put the label in the overlay link's aria-labelledby or [title]
+const titleFromItem = (container) => {
+  const alt = container.querySelector("img[alt]")?.alt?.trim();
+  if (alt) return alt.split(",")[0].trim();
+
+  const overlay = container.querySelector('[data-testid$="--overlay-link"]');
+  const labelId = overlay?.getAttribute("aria-labelledby");
+  const labelText =
+    (labelId && document.getElementById(labelId)?.textContent?.trim()) ||
+    overlay?.querySelector("[title]")?.getAttribute("title")?.trim() ||
+    "";
+  return labelText ? labelText.split(",")[0].trim() : "";
+};
 
 // "4" or "1.2k"; Vinted renders no count node at all for zero favourites
 const parseLikes = (text) => {
@@ -27,7 +40,7 @@ const parseTerms = (value) =>
     .filter((term) => term.length >= 2);
 
 const itemTitle = (itemContainer) =>
-  titleFromAlt(itemContainer.querySelector("img[alt]")).toLowerCase().replace(/\s+/g, " ");
+  titleFromItem(itemContainer).toLowerCase().replace(/\s+/g, " ");
 
 function isNegativeMatch(text, negativeList) {
   if (!text) return false;
@@ -66,7 +79,7 @@ function filterByLikes(minLikes, maxLikes) {
 
     // No count means no favourites yet, so it counts as zero
     const countNode = itemContainer.querySelector(FAVOURITE_COUNT_SELECTOR);
-    const likes = parseLikes(countNode?.textContent);
+    const likes = parseLikes(countNode?.textContent || countNode?.getAttribute("aria-label"));
     if ((minLikes !== null && likes < minLikes) || (maxLikes !== null && likes > maxLikes)) {
       itemContainer.style.display = "none";
     }
@@ -136,7 +149,7 @@ function showItemTitles() {
   }
 
   document.querySelectorAll(ITEM_TITLE_SELECTORS).forEach((item) => {
-    const truncatedText = titleFromAlt(item.querySelector("img[alt]"));
+    const truncatedText = titleFromItem(item);
     if (!truncatedText) return;
 
     if (item.querySelector(".vinted-filter-title")) return;
